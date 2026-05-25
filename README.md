@@ -55,7 +55,7 @@ Web App Preview
 ---------
 
 **Vinay Surya Prakash Donka**  
-Master’s Student in Artificial Intelligence  
+Master’s Student in Information Technology  
 Email: vinayspdonka@gmail.com]
 
  Future Scope
