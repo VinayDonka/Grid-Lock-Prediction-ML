@@ -54,9 +54,9 @@ Web App Preview
  Author
 ---------
 
-**Bhanu Prasad Dharavathu**  
+**Vinay Surya Prakash Donka**  
 Master’s Student in Artificial Intelligence  
-Email: dharavathubahnu340@gmail.com]
+Email: vinayspdonka@gmail.com]
 
  Future Scope
 ----------------
